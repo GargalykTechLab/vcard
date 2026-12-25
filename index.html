@@ -4,8 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Василий Гаргалык: сайты, приложения и журналистика</title>
-<meta name="description" content="Личная страница Василия Гаргалыка из Тирасполя: проекты «Юный Приднестровец» и «Моя семья», публикации в СМИ.">
+<meta name="description" content="Сайт-визитка Василия Гаргалыка из Тирасполя: контакты для журналистов, проекты «Юный Приднестровец» и «Моя семья», публикации в СМИ.">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Василий Гаргалык — сайт-визитка">
+<meta property="og:description" content="Мне 12, я делаю сайты и приложения для школьников и их семей. Контакты, работы и публикации в СМИ.">
+<meta property="og:url" content="https://gargalyktechlab.github.io/vcard/">
+<meta property="og:image" content="https://gargalyktechlab.github.io/vcard/assets/vasiliy-gargalyk.jpg">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Портрет Василия Гаргалыка">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700;900&display=swap" rel="stylesheet">
@@ -20,6 +30,7 @@
     <nav class="nav__links" aria-label="Разделы страницы">
       <a href="#works">Работы</a>
       <a href="#press">Пресса</a>
+      <a class="nav__contact" href="#contacts">Контакты</a>
       <a href="https://github.com/GargalykTechLab" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </div>
@@ -29,15 +40,19 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="container hero__grid">
       <figure class="hero__photo" data-slot="photo" data-alt="Портрет Василия Гаргалыка">
-        <img src="assets/backlit-keyboard-1920.jpg" width="1920" height="1080" alt="Пальцы на подсвеченной клавиатуре ноутбука" fetchpriority="high" decoding="async">
+        <img src="assets/vasiliy-gargalyk.jpg" width="640" height="640" alt="Василий Гаргалык с папкой программы «Что? Откуда? Почему?» на фоне пресс-волла «Первый Приднестровский»" fetchpriority="high" decoding="async">
       </figure>
       <div class="hero__text">
         <h1 id="hero-title">Василий Гаргалык</h1>
         <p class="lead hero__lead">Мне 12, я делаю сайты и приложения для школьников и их семей.</p>
         <div class="hero__actions">
-          <a class="btn" href="#works">Смотреть работы</a>
-          <a class="link" href="#press">Пресса обо мне</a>
+          <a class="btn" href="https://t.me/Garga_13" target="_blank" rel="noopener">Написать в Telegram</a>
+          <a class="link" href="#works">Смотреть работы</a>
         </div>
+        <ul class="hero__reach" role="list">
+          <li><a href="tel:+37377802643">+37377802643</a></li>
+          <li><a href="mailto:gargalik99@vk.com">gargalik99@vk.com</a></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -129,6 +144,48 @@
       </ul>
     </div>
   </section>
+
+  <section class="contacts" id="contacts" aria-labelledby="contacts-title">
+    <div class="container">
+      <div class="contacts__head">
+        <h2 id="contacts-title">Контакты</h2>
+        <p class="lead contacts__lead">Для журналистов: звоните, пишите в Telegram или на почту. Портрет и визитку можно скачать здесь же.</p>
+      </div>
+      <ul class="contacts__list" role="list">
+        <li class="contact">
+          <span class="contact__label">Телефон</span>
+          <a class="contact__value" href="tel:+37377802643">+37377802643</a>
+          <button class="contact__copy" type="button" data-copy="+37377802643" data-done="Телефон скопирован" aria-label="Скопировать телефон">Скопировать</button>
+        </li>
+        <li class="contact">
+          <span class="contact__label">Почта</span>
+          <a class="contact__value" href="mailto:gargalik99@vk.com">gargalik99@vk.com</a>
+          <button class="contact__copy" type="button" data-copy="gargalik99@vk.com" data-done="Адрес почты скопирован" aria-label="Скопировать адрес почты">Скопировать</button>
+        </li>
+        <li class="contact">
+          <span class="contact__label">Telegram</span>
+          <a class="contact__value" href="https://t.me/Garga_13" target="_blank" rel="noopener">@Garga_13</a>
+          <button class="contact__copy" type="button" data-copy="@Garga_13" data-done="Ник в Telegram скопирован" aria-label="Скопировать ник в Telegram">Скопировать</button>
+        </li>
+      </ul>
+      <h3 class="contacts__sub">Скачать</h3>
+      <ul class="files" role="list">
+        <li>
+          <a class="file" href="assets/vasiliy-gargalyk.vcf" download="vasiliy-gargalyk.vcf">
+            <span class="file__name">Визитку для адресной книги</span>
+            <span class="file__meta">vCard: телефон, почта и Telegram одним файлом</span>
+          </a>
+        </li>
+        <li>
+          <a class="file" href="assets/vasiliy-gargalyk.jpg" download="vasiliy-gargalyk.jpg">
+            <span class="file__name">Портрет для публикации</span>
+            <span class="file__meta">JPG, 640 × 640 пикселей</span>
+          </a>
+        </li>
+      </ul>
+      <p class="visually-hidden" role="status" id="copy-status"></p>
+    </div>
+  </section>
 </main>
 
 <footer class="foot">
@@ -138,15 +195,48 @@
       <p class="foot__where">Тирасполь, декабрь 2026</p>
     </div>
     <nav class="foot__nav" aria-label="Ссылки в подвале">
-      <a href="https://github.com/GargalykTechLab" target="_blank" rel="noopener">GitHub</a>
       <a href="#works">Работы</a>
       <a href="#press">Пресса</a>
+      <a href="#contacts">Контакты</a>
+      <a href="https://github.com/GargalykTechLab" target="_blank" rel="noopener">GitHub</a>
       <a href="#top">Наверх</a>
     </nav>
-    <p class="foot__credit" data-credits>Фото вверху: <a href="https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg" target="_blank" rel="noopener">Colin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, Wikimedia Commons. Кадрировано и тонировано.</p>
   </div>
 </footer>
 
+<script>
+(() => {
+  const status = document.getElementById('copy-status');
+  const buttons = document.querySelectorAll('[data-copy]');
+  if (!buttons.length) return;
+  const fallback = (text) => {
+    const area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    area.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    area.remove();
+    return ok;
+  };
+  buttons.forEach((btn) => {
+    let timer;
+    btn.addEventListener('click', async () => {
+      let ok = false;
+      try { await navigator.clipboard.writeText(btn.dataset.copy); ok = true; } catch (e) { ok = fallback(btn.dataset.copy); }
+      if (!ok) { if (status) status.textContent = 'Не удалось скопировать, выделите текст вручную'; return; }
+      btn.textContent = 'Скопировано';
+      btn.classList.add('is-done');
+      if (status) status.textContent = btn.dataset.done || 'Скопировано';
+      clearTimeout(timer);
+      timer = setTimeout(() => { btn.textContent = 'Скопировать'; btn.classList.remove('is-done'); }, 2200);
+    });
+  });
+})();
+</script>
 <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
 document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>
