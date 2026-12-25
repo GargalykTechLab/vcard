@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Василий Гаргалык: сайты, приложения и журналистика</title>
+<meta name="description" content="Личная страница Василия Гаргалыка из Тирасполя: проекты «Юный Приднестровец» и «Моя семья», публикации в СМИ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="nav">
+  <div class="container nav__in">
+    <a class="nav__mark" href="#top" aria-label="Василий Гаргалык, наверх">Василий Гаргалык</a>
+    <nav class="nav__links" aria-label="Разделы страницы">
+      <a href="#works">Работы</a>
+      <a href="#press">Пресса</a>
+      <a href="https://github.com/GargalykTechLab" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <figure class="hero__photo" data-slot="photo" data-alt="Портрет Василия Гаргалыка">
+        <img src="assets/backlit-keyboard-1920.jpg" width="1920" height="1080" alt="Пальцы на подсвеченной клавиатуре ноутбука" fetchpriority="high" decoding="async">
+      </figure>
+      <div class="hero__text">
+        <h1 id="hero-title">Василий Гаргалык</h1>
+        <p class="lead hero__lead">Мне 12, я делаю сайты и приложения для школьников и их семей.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#works">Смотреть работы</a>
+          <a class="link" href="#press">Пресса обо мне</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="works" id="works" aria-labelledby="works-title">
+    <div class="container">
+      <h2 id="works-title">Работы</h2>
+      <ol class="works__list" role="list">
+        <li class="work">
+          <span class="work__num" aria-hidden="true">01</span>
+          <div class="work__body">
+            <h3 class="work__title"><a class="work__link" href="https://young-pridnestrovian.duckdns.org/" target="_blank" rel="noopener">Юный Приднестровец</a></h3>
+            <p class="work__desc">Кружки, секции, олимпиады и волонтёрские проекты для школьников Приднестровья.</p>
+            <p class="work__host">young-pridnestrovian.duckdns.org</p>
+          </div>
+          <figure class="work__shot" data-slot="work-yp" data-kind="product" data-alt="Главный экран «Юного Приднестровца» на телефоне">
+            <img src="assets/raboty-yunyy-pridnestrovets.png" width="780" height="1688" loading="lazy" decoding="async" alt="Экран телефона: заголовок «Найди своё занятие рядом с домом», строка поиска и кнопка «Найти»">
+          </figure>
+        </li>
+        <li class="work">
+          <span class="work__num" aria-hidden="true">02</span>
+          <div class="work__body">
+            <h3 class="work__title"><a class="work__link" href="https://moyasemya.vasyagarga12.workers.dev/" target="_blank" rel="noopener">Моя семья</a></h3>
+            <p class="work__desc">Семейное приложение: родители начисляют монеты за добрые дела, а дети копят их на покупки из «Маркета».</p>
+            <p class="work__host">moyasemya.vasyagarga12.workers.dev</p>
+          </div>
+          <figure class="work__shot" data-slot="work-ms" data-kind="product" data-alt="Экран входа в «Мою семью» на телефоне">
+            <img src="assets/raboty-moya-semya.png" width="780" height="1688" loading="lazy" decoding="async" alt="Экран телефона: выбор входа «Я родитель» через Telegram или «Я ребёнок» по коду семьи">
+          </figure>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="say" aria-labelledby="say-title">
+    <div class="container">
+      <h2 class="say__text" id="say-title">Три года веду детскую программу «Что? Откуда? Почему?» на Первом Приднестровском</h2>
+      <p class="say__by">Так обо мне написали «Новости Приднестровья» 3 октября 2025 года.</p>
+    </div>
+  </section>
+
+  <section class="press" id="press" aria-labelledby="press-title">
+    <div class="container">
+      <div class="press__head">
+        <h2 id="press-title">Пресса</h2>
+        <p class="lead press__lead">Четыре публикации, где назвали меня или мой проект.</p>
+      </div>
+      <ul class="press__list" role="list">
+        <li>
+          <a class="press__row" href="https://novostipmr.com/ru/content/shkola-molodogo-zhurnalista-vnov-nachala-obuchenie-shkolnikov-i" target="_blank" rel="noopener">
+            <time class="press__date" datetime="2025-10-03">3 октября 2025</time>
+            <span class="press__src">Новости Приднестровья</span>
+            <span class="press__body">
+              <span class="press__title">Школа молодого журналиста вновь начала обучение школьников и студентов</span>
+              <span class="press__note">Меня назвали самым юным участником набора: «Мне будет полезно больше узнать о профессии».</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="press__row" href="https://tiraspol-news.ru/other/2026/11/28/282947.html" target="_blank" rel="noopener">
+            <time class="press__date" datetime="2026-11-28">28 ноября 2026</time>
+            <span class="press__src">Лента новостей Приднестровья</span>
+            <span class="press__body">
+              <span class="press__title">В Тирасполе проходит заключительный отборочный этап IT-активити «CyberSprint»</span>
+              <span class="press__note">Самый младший участник: 12 лет, школа № 3. Организаторы допустили меня наравне со всеми.</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="press__row" href="https://mincifra.gospmr.org/2026/12/01/cybersprint-%D1%87%D0%B5%D1%82%D1%8B%D1%80%D0%B5-%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0-%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D0%BA%D0%B8-%D0%B8%D0%B4%D0%B5%D0%B9-%D0%B8-%D0%BD%D0%BE%D0%B2%D1%8B%D0%B5-it/" target="_blank" rel="noopener">
+            <time class="press__date" datetime="2026-12-01">1 декабря 2026</time>
+            <span class="press__src">Минцифры ПМР</span>
+            <span class="press__body">
+              <span class="press__title">CyberSprint: четыре города, десятки идей и новые <span class="press__keep">IT-таланты Приднестровья</span></span>
+              <span class="press__note">Отметили сольное выступление 12-летнего участника из Тирасполя с каталогом «Юный Приднестровец».</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="press__row" href="https://tiraspol-news.ru/society/2026/12/03/283703.html" target="_blank" rel="noopener">
+            <time class="press__date" datetime="2026-12-03">3 декабря 2026</time>
+            <span class="press__src">Лента новостей Приднестровья</span>
+            <span class="press__body">
+              <span class="press__title">Отборочный марафон «CyberSprint» по республике завершён: впереди финал весной 2027 года!</span>
+              <span class="press__note">Сольный выход 12-летнего участника из Тирасполя с каталогом кружков назвали отдельным событием.</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container foot__in">
+    <div class="foot__id">
+      <p class="foot__name">Василий Гаргалык</p>
+      <p class="foot__where">Тирасполь, декабрь 2026</p>
+    </div>
+    <nav class="foot__nav" aria-label="Ссылки в подвале">
+      <a href="https://github.com/GargalykTechLab" target="_blank" rel="noopener">GitHub</a>
+      <a href="#works">Работы</a>
+      <a href="#press">Пресса</a>
+      <a href="#top">Наверх</a>
+    </nav>
+    <p class="foot__credit" data-credits>Фото вверху: <a href="https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg" target="_blank" rel="noopener">Colin</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, Wikimedia Commons. Кадрировано и тонировано.</p>
+  </div>
+</footer>
+
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
