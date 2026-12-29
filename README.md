@@ -19,7 +19,7 @@
 ## Файлы
 
 - Шрифты лежат локально в `assets/fonts/`: Podkova (заголовки) и Golos Text (текст), оба с кириллицей.
-- QR-код на сайт: `assets/qr-site.svg`.
+- QR-код на сайт в фирменном стиле: `assets/qr-site.svg` (круглые точки, кольца-глазки, пыльно-розовые центры).
 - Портрет: `assets/vasiliy-gargalyk.jpg`.
 - Визитка для адресной книги: `assets/vasiliy-gargalyk.vcf`.
 - Скриншоты проектов: `assets/raboty-yunyy-pridnestrovets.png` и `assets/raboty-moya-semya.png`.

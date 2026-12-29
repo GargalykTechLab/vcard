@@ -458,16 +458,19 @@
 
 .qr-frame {
   flex: none;
-  width: clamp(6rem, 9vw, 7.75rem);
-  padding: 0.5rem;
+  width: clamp(10.5rem, 11.5vw, 11.25rem);
+  padding: 0.45rem;
   border: 1.5px dashed var(--rule);
-  border-radius: 1rem;
+  border-radius: 1.75rem;
   background: #fcfaf5;
+  box-shadow: 0 0 0 6px var(--sage);
 }
 
 .qr-frame img {
+  display: block;
   width: 100%;
   height: auto;
+  border-radius: 1.3rem;
 }
 
 /* Section headings -------------------------------------------------------- */
@@ -1700,10 +1703,6 @@
     padding-block: 0;
   }
 
-  .hero__aside-title br {
-    display: none;
-  }
-
   .hero__aside-title {
     font-size: clamp(2.2rem, 1.4rem + 2.4vw, 3rem);
   }
@@ -1796,10 +1795,6 @@
 
   .hero__actions {
     gap: 0.4rem 1.25rem;
-  }
-
-  .hero__aside-title br {
-    display: inline;
   }
 
   .signal {
