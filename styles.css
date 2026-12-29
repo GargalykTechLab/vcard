@@ -212,7 +212,7 @@
   border-radius: 6px;
 }
 
-/* Hero: two sides of the card, divided by the rose spine ------------------ */
+/* Hero: two sides of the card --------------------------------------------- */
 
 .hero {
   background: var(--paper);
@@ -220,7 +220,7 @@
 
 .hero__spread {
   display: grid;
-  grid-template-columns: minmax(0, 1.08fr) clamp(2rem, 4vw, 3.5rem) minmax(0, 0.92fr);
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
   min-height: calc(100svh - var(--header-h));
 }
 
@@ -237,10 +237,6 @@
 
 .hero__side--back {
   padding-left: clamp(1.25rem, 3vw, 3rem);
-}
-
-.hero__band {
-  background: linear-gradient(180deg, #c9928f 0%, #c18784 55%, #b97e7b 100%);
 }
 
 .folio {
@@ -1693,12 +1689,7 @@
   .hero__side--back {
     padding-top: clamp(1.5rem, 3.5vw, 2rem);
     padding-bottom: clamp(2rem, 4vw, 2.5rem);
-  }
-
-  .hero__band {
-    width: calc(100% + var(--gutter) * 2);
-    height: 12px;
-    margin-inline: calc(var(--gutter) * -1);
+    border-top: 1px solid var(--rule-soft);
   }
 
   .hero__body {
